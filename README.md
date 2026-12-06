@@ -1,4 +1,4 @@
-## Hi, I'm Mercy 👋
+## Hello, I am Mercy Okwoli,
 
 I'm a **Data Analyst and Aspiring Data Engineer in Finance**. I build data pipelines, clean and analyse data,
 and turn it into dashboards and insights that support better financial and business decisions.
