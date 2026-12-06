@@ -3,8 +3,8 @@
 I'm a **data analyst and aspiring data engineer**. I build data pipelines, clean and analyse data,
 and turn it into dashboards and insights that help people make better decisions.
 
-- 🔭 Currently building a **Financial Market Intelligence Platform**: streaming stock data with Kafka, processing it with Spark, storing it in PostgreSQL and showing it in a Streamlit dashboard.
-- 🌱 Currently learning: Apache Airflow and Power BI.
+- 🔭 Currently building a **Financial Market Intelligence Platform**: streaming stock data with Kafka, storing it in PostgreSQL and showing it in a Streamlit dashboard.
+- 🌱 Currently learning: Apache Spark, Apache Airflow and Power BI.
 
 ### 🛠️ Languages and tools
 
@@ -15,7 +15,6 @@ and turn it into dashboards and insights that help people make better decisions.
 
 **Data engineering**<br>
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 **Databases**<br>
@@ -47,7 +46,7 @@ and turn it into dashboards and insights that help people make better decisions.
 
 | Project | What it does | Tools |
 |---|---|---|
-| [Financial Market Intelligence Platform](https://github.com/okwolimercy44-alt/Financial-Market-Intelligence-Project) | End-to-end pipeline that collects US stock prices and news, streams them through Kafka, and shows them in a live dashboard | Python, Kafka, Spark, PostgreSQL, Docker, Streamlit |
+| [Financial Market Intelligence Platform](https://github.com/okwolimercy44-alt/Financial-Market-Intelligence-Project) | End-to-end pipeline that collects US stock prices and news, streams them through Kafka, and shows them in a live dashboard | Python, Kafka, PostgreSQL, Docker, Streamlit |
 | [IBM Data Engineering Capstone](https://github.com/okwolimercy44-alt/IBM-Data-Engineering-Capstone) | Database design, data loading, indexing and automated exports | MySQL, MongoDB, SQL, Bash, Docker |
 | [Bellabeat Case Study](https://github.com/okwolimercy44-alt/bellabeat-case-study) | Fitness tracker data analysis with marketing recommendations | Python, pandas, Seaborn |
 | [Customer Analytics](https://github.com/okwolimercy44-alt/customer-analytics) | RFM scoring and K-Means clustering of 4,000+ online retail customers | Python, pandas, scikit-learn |
