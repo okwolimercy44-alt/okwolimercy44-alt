@@ -1,7 +1,7 @@
 ## Hi, I'm Mercy 👋
 
-I'm a **data analyst and aspiring data engineer**. I build data pipelines, clean and analyse data,
-and turn it into dashboards and insights that help people make better decisions.
+I'm a **Data Analyst and Aspiring Data Engineer in Finance**. I build data pipelines, clean and analyse data,
+and turn it into dashboards and insights that support better financial and business decisions.
 
 - 🔭 Currently building a **Financial Market Intelligence Platform**: streaming stock data with Kafka, storing it in PostgreSQL and showing it in a Streamlit dashboard.
 - 🌱 Currently learning: Apache Spark, Apache Airflow and Power BI.
